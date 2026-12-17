@@ -1,25 +1,15 @@
 # Hi, I'm Ervin Leanos
 
 Information Systems graduate from the University of Texas at Arlington
-with interests in infrastructure engineering, cloud engineering, backend development,
-networking, and automation.
+with hands-on experience in Linux administration, virtualization,
+backend development, and infrastructure automation.
 
-I maintain a personal homelab where I build applications, manage
-virtualized infrastructure, and develop tools to automate network
-and systems administration.
+I build and maintain a self-hosted infrastructure environment where
+I develop APIs, deploy containerized applications, automate network
+discovery, and experiment with locally hosted AI systems.
 
-## Technical Skills
-
-|      Category       |             Technologies               |
-|---------------------|----------------------------------------|
-| Programming         | Python, Java, C, SQL                   |
-| Infrastructure      | Linux, Ubuntu Server, Proxmox VE       |
-| Containerization    | Docker, Docker Compose, Portainer      |
-| Networking          | DNS, SSH, Tailscale, Pi-hole           |
-| Backend Development | FastAPI, Spring Boot, REST APIs        |
-| Databases           | PostgreSQL, MySQL, SQLAlchemy, Alembic |
-| Monitoring          | Uptime Kuma                            |
-| Web Development     | HTML, CSS, Thymeleaf                   |
+My professional interests include infrastructure engineering,
+cloud computing, backend development, and network engineering.
 
 ## Featured Projects
 
@@ -49,6 +39,21 @@ A self-hosted AI assistant exploring local language model inference,
 messaging integration, and automated task execution on Apple Silicon.
 
 **Technologies:** Python, macOS, Local LLMs
+
+## Technical Skills
+
+|      Category       |             Technologies               |
+|---------------------|----------------------------------------|
+| Programming         | Python, Java, C, SQL                   |
+| Infrastructure      | Linux, Ubuntu Server, Proxmox VE       |
+| Containerization    | Docker, Docker Compose, Portainer      |
+| Networking          | DNS, SSH, Tailscale, Pi-hole           |
+| Backend Development | FastAPI, Spring Boot, REST APIs        |
+| Databases           | PostgreSQL, MySQL, SQLAlchemy, Alembic |
+| Monitoring          | Uptime Kuma                            |
+| Web Development     | HTML, CSS, Thymeleaf                   |
+
+
 
 ## Currently Exploring
 

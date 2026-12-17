@@ -13,7 +13,7 @@ cloud computing, backend development, and network engineering.
 
 ## Featured Projects
 
-### Network Topology & Infrastructure Monitoring API
+### [Network Topology & Infrastructure Monitoring API](https://github.com/Ervin-Leanos/network-topology-api)
 A containerized REST API that automates infrastructure discovery,
 maintains network asset inventories, and maps relationships between
 physical and virtual resources.

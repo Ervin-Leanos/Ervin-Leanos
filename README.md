@@ -1,12 +1,12 @@
 # Hi, I'm Ervin Leanos
 
 Information Systems graduate from the University of Texas at Arlington
-with hands-on experience in Linux administration, virtualization,
-backend development, and infrastructure automation.
+with hands-on experience in infrastructure administration, backend
+development, virtualization, and automation.
 
-I build and maintain a self-hosted infrastructure environment where
-I develop APIs, deploy containerized applications, automate network
-discovery, and experiment with locally hosted AI systems.
+I maintain a self-hosted homelab where I deploy containerized
+applications, develop REST APIs, automate infrastructure discovery,
+and experiment with local AI integration.
 
 My professional interests include infrastructure engineering,
 cloud computing, backend development, and network engineering.
@@ -14,11 +14,17 @@ cloud computing, backend development, and network engineering.
 ## Featured Projects
 
 ### [Network Topology & Infrastructure Monitoring API](https://github.com/Ervin-Leanos/network-topology-api)
-A containerized REST API that automates infrastructure discovery,
-maintains network asset inventories, and maps relationships between
-physical and virtual resources.
 
-**Technologies:** Python, FastAPI, PostgreSQL, Docker, Proxmox VE
+Developed a containerized REST API integrating three infrastructure
+discovery sources to automate network inventory and topology mapping.
+
+- Maps 9 infrastructure nodes and 8 hosting relationships.
+- Supports MAC vendor identification using 40,000+ manufacturer prefixes.
+- Automates infrastructure synchronization every five minutes.
+- Implements four PostgreSQL application tables with Alembic migrations.
+
+**Technologies:** Python, FastAPI, PostgreSQL, SQLAlchemy,
+Alembic, Docker Compose, Proxmox VE
 
 ### Homelab Infrastructure
 A self-hosted virtualization environment supporting 7+ Docker
@@ -52,7 +58,7 @@ messaging integration, and automated task execution on Apple Silicon.
 | Databases           | PostgreSQL, MySQL, SQLAlchemy, Alembic |
 | Monitoring          | Uptime Kuma                            |
 | Web Development     | HTML, CSS, Thymeleaf                   |
-
+| Version Control     | Git, GitHub                            |
 
 
 ## Currently Exploring
@@ -68,3 +74,7 @@ messaging integration, and automated task execution on Apple Silicon.
 - B.S. in Information Systems — University of Texas at Arlington
 - Based in Dallas–Fort Worth, Texas
 - Bilingual in English and Spanish
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/ervin-leanos-6b7805293/)
